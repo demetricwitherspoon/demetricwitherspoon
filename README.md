@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there 👋, Im Demetric Witherspoon
 
-<!--
-**demetricwitherspoon/demetricwitherspoon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Cyber Forensics student at the University of Baltimore.
+My favorite part of an investigation is piecing together what
+happened from the evidence a system leaves behind.
 
-Here are some ideas to get you started:
+I’m studying for CompTIA CySA+ and building a portfolio in
+digital forensics, incident response, and network traffic analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### First project in progress
+**Wireshark traffic investigation** — I’ll analyze a practice
+packet capture and write up what I found, how I verified it,
+and what the capture leaves unanswered.
+
+**Tools I’ve used:** Wireshark, tcpdump, FTK Imager, Autopsy,
+Magnet AXIOM, and Linux.
